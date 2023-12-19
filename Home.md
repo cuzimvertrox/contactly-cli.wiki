@@ -10,7 +10,7 @@
 - **Export und Import:** Unterstützt den Export und Import von Kontakten im VCF-Format.
 
 ## Installation
-Die genauen Anweisungen zur Installation und Einrichtung des Projekts finden Sie auf der Seite [Setup und Installation](Link-zur-Installationsanleitung).
+Die genauen Anweisungen zur Installation und Einrichtung des Projekts finden Sie auf der Seite [Setup und Installation](https://github.com/cuzimvertrox/contactly-cli/wiki/Setup-und-Installation-des-Projektes-in-VS).
 
 
 ---

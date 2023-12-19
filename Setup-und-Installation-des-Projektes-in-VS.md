@@ -16,10 +16,8 @@ Willkommen beim Einrichtungsleitfaden für `contacly-cli`. Folgen Sie diesen Sch
 - Sie können auch die neueste Release-Version direkt von der [Release-Seite](https://github.com/cuzimvertrox/contactly-cli/releases/tag/release) auf GitHub herunterladen.
 
 ## Erste Schritte
-- Nach der Installation starten Sie das Tool über die Kommandozeile, um auf die Hauptfunktionen zuzugreifen.
+- Nach der Installation starten Sie das Tool über die Windows Suche, um auf das Hautpmenü und Funktionen von `contacly-cli` zuzugreifen.
 
-## Weitere Hilfe
-- Bei Problemen oder Fragen wenden Sie sich bitte an die [Support-Seite](Link-zur-Support-Seite) im Wiki.
 
 ---
 

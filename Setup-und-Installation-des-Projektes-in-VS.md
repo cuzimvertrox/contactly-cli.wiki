@@ -13,7 +13,7 @@ Willkommen beim Einrichtungsleitfaden für `contacly-cli`. Folgen Sie diesen Sch
 4. **Build des Projekts:** Bauen Sie das Projekt in Visual Studio, um sicherzustellen, dass keine Fehler auftreten.
 
 ## Release-Version
-- Sie können auch die neueste Release-Version direkt von der [Release-Seite](Link-zur-Release-Seite) auf GitHub herunterladen.
+- Sie können auch die neueste Release-Version direkt von der [Release-Seite](https://github.com/cuzimvertrox/contactly-cli/releases/tag/release) auf GitHub herunterladen.
 
 ## Erste Schritte
 - Nach der Installation starten Sie das Tool über die Kommandozeile, um auf die Hauptfunktionen zuzugreifen.
